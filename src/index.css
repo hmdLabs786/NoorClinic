@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", sans-serif;
+  
+  --color-brand: #0D9488;
+  --color-brand-light: #CCFBF1;
+  --color-brand-dark: #0F766E;
+  --color-slate-background: #F8FAF9;
+  --color-slate-text: #2D3748;
+  --color-slate-muted: #718096;
+  --color-slate-dark: #1A202C;
+  --color-navy-footer: #0F172A;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-background text-slate-text antialiased;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply text-slate-dark font-extrabold tracking-tight;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.blob {
+  @apply fixed z-[-1] blur-[80px] opacity-40 pointer-events-none;
+}
+
+.btn-primary {
+  @apply bg-brand text-white font-bold px-8 py-4 rounded-xl transition-all shadow-[0_10px_15px_-3px_rgba(13,148,136,0.2)] hover:scale-[1.02] active:scale-[0.98];
+}
+
+.card-natural {
+  @apply bg-white p-6 rounded-[24px] border border-[#EDF2F7] shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-all hover:shadow-xl;
+}
